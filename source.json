@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "jetbrains.com",
+        "jetbrains.com.cn",
+        "github.com",
+        "civitai.com",
+        "chatgpt.com",
+        "google.com"
+      ]
+    }
+  ]
+}
